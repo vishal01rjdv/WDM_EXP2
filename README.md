@@ -43,6 +43,10 @@ G40,high,yes,excellent,yes
 8) Click on edit button which shows buying table on weka.
 ### OUTPUT:
 
+<img width="1260" height="678" alt="Screenshot 2026-12-02 202109" src="https://github.com/user-attachments/assets/5d1b16cd-d4b2-4c21-b426-57f31507e69e" />
+
+<img width="1887" height="1005" alt="Screenshot 2026-12-02 202231" src="https://github.com/user-attachments/assets/ea969a73-dc83-40ad-be30-c149fc26e215" />
+
 
 ### Procedure for Association Rules:
 1) Open Start -> Programs -> Accessories -> Notepad
@@ -53,5 +57,8 @@ G40,high,yes,excellent,yes
 6) Click on Start button and output will be displayed on the right side of the window.
 
 ### OUTPUT:
+
+<img width="1885" height="1000" alt="Screenshot 2026-12-02 202508" src="https://github.com/user-attachments/assets/ea67b023-fa54-495f-bb55-94cab768d6b5" />
+
 
 ### RESULT: 
